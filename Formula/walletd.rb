@@ -2,8 +2,8 @@ class Walletd < Formula
   desc "Dedicated Sia wallet"
   homepage "https://github.com/SiaFoundation/walletd"
   url "https://github.com/SiaFoundation/walletd.git",
-      tag:      "v2.16.1",
-      revision: "5e569ff928581fa091932851670b6d79cf8443b4"
+      tag:      "v2.16.2",
+      revision: "cc79fbdd13984e1bb32335607a562edaed6ec411"
 
   depends_on "gcc" => :build
   depends_on "go" => :build
