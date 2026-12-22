@@ -2,8 +2,8 @@ class Renterd < Formula
   desc "Renting application for the Sia network"
   homepage "https://github.com/SiaFoundation/renterd"
   url "https://github.com/SiaFoundation/renterd.git",
-      tag:      "v2.9.6",
-      revision: "457ecf30cd8675e95b0ac56726de02fbe853e45d"
+      tag:      "v2.9.7",
+      revision: "8861b6dd298b6778267c50f174b6c0c73beaa0da"
 
   depends_on "gcc" => :build
   depends_on "go" => :build
