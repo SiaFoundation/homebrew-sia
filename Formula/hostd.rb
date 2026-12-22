@@ -2,8 +2,8 @@ class Hostd < Formula
   desc "Hosting daemon for the Sia network"
   homepage "https://github.com/SiaFoundation/hostd"
   url "https://github.com/SiaFoundation/hostd.git",
-      tag:      "v2.13.0",
-      revision: "408ce77f3da4c737db85a88e7629039a8a94383a"
+      tag:      "v2.13.1",
+      revision: "3ec41e456537a3253bbba3e610e38cce22c694b1"
 
   depends_on "gcc" => :build
   depends_on "go" => :build
